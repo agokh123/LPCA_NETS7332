@@ -1,6 +1,4 @@
 
-- lpca-graphs: LPCA/TSVD graph factorization utilities + loaders + random-graph baselines
-- lpca-extension: extension notebook utilities (numpy LPCA, evaluation helpers, PPR/CSR ops, Phase E helpers)
 
 
  `lpca_graphs`
